@@ -118,8 +118,11 @@ public sealed class DesktopManager : IDisposable
     private static string ResolveHelperName()
     {
         var build = Environment.OSVersion.Version.Build;
-        return build >= 26100
-            ? "VirtualDesktop11-24H2.exe"
-            : "VirtualDesktop11.exe";
+        return build switch
+        {
+            >= 26100 => "VirtualDesktop11-24H2.exe",
+            >= 22000 => "VirtualDesktop11.exe",
+            _ => "VirtualDesktop.exe"
+        };
     }
 }

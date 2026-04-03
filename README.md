@@ -1,6 +1,6 @@
 # Sticky Monitor
 
-Sticky Monitor is a native Windows 11 desktop utility that lets you mark specific displays as "sticky" so windows on those displays stay visible across virtual desktop switches.
+Sticky Monitor is a native Windows desktop utility that lets you mark specific displays as "sticky" so windows on those displays stay visible across virtual desktop switches.
 
 Windows does not support true per-monitor virtual desktops, so this app simulates the behavior by pinning windows and reapplying sticky state when needed.
 
@@ -22,18 +22,19 @@ Sticky Monitor is useful if you:
 
 ## Requirements
 
-- Windows 11
+- Windows 10 version 2004 or newer
 - multiple monitors recommended
 - works best with normal desktop applications
 
 ## Compatibility
 
-The package includes helper support for the current mainstream Windows 11 branches:
+The package includes helper support for current mainstream Windows desktop builds:
 
+- `VirtualDesktop.exe` for Windows 10 2004 through 22H2
 - `VirtualDesktop11.exe` for earlier Windows 11 builds
 - `VirtualDesktop11-24H2.exe` for Windows 11 24H2 and newer
 
-This improves compatibility across current Windows 11 builds, but it is still not possible to guarantee identical behavior on every machine or future Windows update. Virtual desktop behavior depends on Windows internals and some apps resist manipulation.
+This improves compatibility across current Windows 10 and Windows 11 builds, but it is still not possible to guarantee identical behavior on every machine or future Windows update. Virtual desktop behavior depends on Windows internals and some apps resist manipulation.
 
 ## Quick Start
 
@@ -93,7 +94,7 @@ When a monitor is marked sticky:
 - elevated apps may not be controllable from a non-elevated app
 - fullscreen, cloaked, shell-managed, or protected windows may be ignored
 - some applications behave differently from normal desktop windows
-- behavior can vary slightly across Windows 11 builds
+- behavior can vary across Windows 10 and Windows 11 builds
 
 ## If something looks wrong
 

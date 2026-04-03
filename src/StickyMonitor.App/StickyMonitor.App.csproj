@@ -26,6 +26,9 @@
     <Content Include="..\..\vendor\VirtualDesktop11.exe" Link="VirtualDesktop11.exe">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="..\..\vendor\VirtualDesktop.exe" Link="VirtualDesktop.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <PackageReference Include="System.Management" Version="10.0.5" />
     <PackageReference Include="VirtualDesktop" Version="5.0.5" />
   </ItemGroup>
