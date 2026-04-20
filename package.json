@@ -4,10 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "npm run icons:build && C:\\dotnet\\dotnet.exe publish src/StickyMonitor.App/StickyMonitor.App.csproj -c Release -r win-x64 --self-contained true -o dist/app",
+    "build": "dotnet publish src/StickyMonitor.App/StickyMonitor.App.csproj -c Release -r win-x64 --self-contained true -o dist/app",
     "icons:build": "node scripts/generate-icons.mjs",
+    "build:with-icons": "npm run icons:build && npm run build",
     "package": "powershell -ExecutionPolicy Bypass -File scripts/create-package.ps1",
-    "run": "C:\\dotnet\\dotnet.exe run --project src/StickyMonitor.App/StickyMonitor.App.csproj",
+    "run": "dotnet run --project src/StickyMonitor.App/StickyMonitor.App.csproj",
     "shortcuts:install": "powershell -ExecutionPolicy Bypass -File scripts/install-shortcuts.ps1",
     "shortcuts:uninstall": "powershell -ExecutionPolicy Bypass -File scripts/uninstall-shortcuts.ps1"
   },

@@ -26,6 +26,18 @@ Sticky Monitor is useful if you:
 - multiple monitors recommended
 - works best with normal desktop applications
 
+## Build requirements
+
+To compile from source on another Windows PC, install:
+
+- .NET 8 SDK
+
+Then make sure this command works in a normal terminal:
+
+- `dotnet --version`
+
+Node.js is only needed if you want to regenerate the icon assets locally.
+
 ## Compatibility
 
 The package includes helper support for current mainstream Windows desktop builds:
@@ -110,15 +122,21 @@ If the app starts but appears slow right after sign-in, wait a moment and reopen
 ## Build from source
 
 ```powershell
-cd D:\tools\sticky-monitor
-npm install
+cd sticky-monitor
+dotnet publish src/StickyMonitor.App/StickyMonitor.App.csproj -c Release -r win-x64 --self-contained true -o dist/app
+```
+
+Or, if you prefer the npm wrapper:
+
+```powershell
+cd sticky-monitor
 npm run build
 ```
 
 ## Create packages
 
 ```powershell
-cd D:\tools\sticky-monitor
+cd sticky-monitor
 npm run package
 ```
 
@@ -127,6 +145,16 @@ This creates:
 - `packages\StickyMonitor-Portable\`
 - `packages\StickyMonitor-Portable.zip`
 - `packages\StickyMonitor-Installer\`
+
+## Regenerate icons
+
+Only needed if you want to rebuild the packaged icon assets:
+
+```powershell
+cd sticky-monitor
+npm install
+npm run build:with-icons
+```
 
 ## Source layout
 
